@@ -1,0 +1,15 @@
+kutle = float(input("Kilogram cinsinden vücut kütlenizi giriniz: "))
+boy = float(input("Boy uzunluğunuzu metre cinsinden giriniz: "))
+
+vki = kutle / (boy ** 2)
+
+if vki < 18.5:
+    print("Zayıf")
+elif 18.5 <= vki < 25.0:
+    print("Sağlıklı")
+elif 25.0 <= vki < 30.0:
+    print("Şişman")
+elif 30.0 <= vki < 40.0:
+    print("Obez")
+else:
+    print("Aşırı Obez (Morbid Obez)")
